@@ -1,0 +1,48 @@
+.base-node {
+  background: #111827;
+  color: #e5e7eb;
+  border-radius: 10px;
+  border: 1px solid #1f2933;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.base-node.selected {
+  border-color: #6366f1;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.6);
+}
+
+.node-header {
+  margin-bottom: 8px;
+}
+
+.node-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.node-description {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.node-body input,
+.node-body textarea,
+.node-body select {
+  width: 100%;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: white;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+
+.text-node-textarea {
+  pointer-events: auto;
+}
+
+/* 👇 This is the KEY fix */
+.react-flow__connection-dragging .text-node-textarea {
+  pointer-events: none;
+}
